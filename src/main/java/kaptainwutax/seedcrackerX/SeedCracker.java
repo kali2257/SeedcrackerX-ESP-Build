@@ -6,6 +6,8 @@ import kaptainwutax.seedcrackerX.config.Config;
 import kaptainwutax.seedcrackerX.cracker.storage.DataStorage;
 import kaptainwutax.seedcrackerX.finder.FinderQueue;
 import kaptainwutax.seedcrackerX.init.ClientCommands;
+import kaptainwutax.seedcrackerX.render.OreESP;
+import kaptainwutax.seedcrackerX.render.OreESP;
 import kaptainwutax.seedcrackerX.util.Database;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.client.command.v2.ClientCommandRegistrationCallback;
